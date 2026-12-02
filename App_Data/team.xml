@@ -682,4 +682,38 @@
 		<ResearchGate></ResearchGate>
 		<CurrentMember>Y</CurrentMember>
 	</Person>
+	<Pet>
+		<ID>41</ID>
+		<Name>Moto Moto and Moon</Name>
+		<Nickname>Moto, Moonie, they both also respond to ‘DINNER’</Nickname>
+		<HumanName>Ginna</HumanName>
+		<ImagePath>ginnacats.png</ImagePath>
+		<Bio>
+		Ginna had been begging for a cat since she was nine, even making PowerPoints to plead her case. Her mother eventually agreed in 2021, with the condition that he be called Moto Moto, after her favourite character from Madagascar 2. 
+
+		Moto (left) is a British Shorthair who just about tolerates the family. Despite this, they suspect he has a very high IQ, given he has taught himself to unhook the front door chain. 
+
+		Moon (right) joined in 2023 to keep him company. He is a Ragdoll and extremely affectionate. Both are united in their terror of men and their talent for acting as though they have never been fed a day in their lives. They can be found either fighting, or conspiring to break into the treats cupboard.
+		</Bio>
+	</Pet>
+	<Person>
+		<ID>42</ID>
+		<Name>Jingtao Wang</Name>
+		<Title>Dr</Title>
+		<Job>Postdoctoral Research Associate</Job>
+		<Email>jw2603@cam.ac.uk</Email>
+		<ResearchInterest>AI for biomedical discovery, deep generative modelling and active learning, single-cell genomics, virtual cell modelling, ageing and age-related diseases.</ResearchInterest>
+		<Biography>
+			Jingtao Wang is a Postdoctoral Research Associate in the Ryten Lab at the UK Dementia Research Institute, University of Cambridge. He completed his BEng in Computer Science at Harbin Institute of Technology, MS in Automated Science at Carnegie Mellon University, and PhD in Experimental Medicine at McGill University.
+
+			His doctoral research focused on developing AI methods for biomedical discovery, particularly deep generative models for single-cell genomics. In the Ryten Lab, he is developing more biologically grounded AI models that capture regulatory mechanisms beyond gene-level expression.
+
+			His long-term goal is to develop AI-driven closed-loop systems for automated scientific discovery, in which virtual cell models guide experimental design and data acquisition and are iteratively refined using newly acquired data, ultimately accelerating the discovery of mechanisms underlying ageing and age-related diseases.
+		</Biography>
+		<ImagePath>jingtao.png</ImagePath>
+		<GitHub>JingtaoWang22</GitHub>
+		<GoogleScholar></GoogleScholar>
+		<ResearchGate>Jingtao-Wang-2191845705</ResearchGate>
+		<CurrentMember>Y</CurrentMember>
+	</Person>
 </TeamMembers>
