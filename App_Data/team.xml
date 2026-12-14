@@ -410,14 +410,14 @@
 		<ID>25</ID>
 		<Name>Melissa Grant-Peters</Name>
 		<Title>DPhil</Title>
-		<Job>Postdoctoral Research Fellow</Job>
-		<Email>m.grant-peters@ucl.ac.uk</Email>
+		<Job>Research Fellow</Job>
+		<Email>mg2180@cam.ac.uk</Email>
 		<ResearchInterest>
-			Neurodegenerative disorders; molecular neuroscience; high resolution and high throughput molecular profiling methods; interdisciplinary approaches to neuroscience; cross-modality and cross-disease integrative analysis
-		</ResearchInterest>
+			Spatially resolved molecular methods, Molecular profiling technology integration, Spectroscopy, Cross-disease comparisons		</ResearchInterest>
 		<Biography>
-			Melissa is currently a postdoctoral research fellow in the Ryten lab at University College London. Her current project focuses on understanding the changes to cellular architecture in the context of Parkinson’s disease by using a combination of single cell and spatially resolved transcriptomic data.
-      Her scientific background is quite broad, having studied a BSc in interdisciplinary science and technology (Federal University of São Paulo) and subsequently specialising in neuroscience with an MSc (University College Cork). She returned to her interdisciplinary interests for her doctoral studies in the Dendrou lab (University of Oxford), where she used an integrative approach to profile the spatially resolved molecular landscape of the human central nervous system.
+			Melissa is an MS Society ECR Research Fellow hosted by the Ryten lab in the UK DRI at the University of Cambridge. She approaches neuroscience research from an interdisciplinary background, having studied a BSc in interdisciplinary science and technology (Federal University of São Paulo) and subsequently specialising in neuroscience with an MSc (University College Cork). She combined the interdisciplinary perspective with neuroscience during her DPhil at the Dendrou lab (University of Oxford), where she used an integrative approach to profile the spatially resolved molecular landscape of the human central nervous system. 
+
+			Melissa’s research goal is to use molecular profiling methods to improve patient stratification for drug trials and in clinical settings for treatment. Her programme does this in two separate streams, firstly by improving our understanding of the molecular features underlying neurodegenerative diseases, and secondly by developing approaches to identify the underlying molecular biology in patients non-invasively. 
 		</Biography>
 		<ImagePath>melissa.png</ImagePath>
 		<GitHub>mgrantpeters</GitHub>
@@ -428,17 +428,18 @@
 	<Person>
 		<ID>26</ID>
 		<Name>Rhys Dore</Name>
-		<Title>Dr [BA BMBCh MSc MRCPCH]</Title>
-		<Job>Academic Clinical Fellow</Job>
-		<Email>rhys.dore.20@ucl.ac.uk</Email>
+		<Title>Dr [BA BMBCh MSc MRCPCH (2021) DipRCPath (2025)]</Title>
+		<Job>Wellcome Trust Clinical PhD Fellow</Job>
+		<Email>rmd81@cam.ac.uk</Email>
 		<ResearchInterest>
-			Research Interests: Clinical Genetics, Clinical Paediatrics, Bioinformatics, Rare Disease
+			Research Interests: Clinical Genetics, Rare Diseases, Neurogenetics, Transcriptomics, RNA Biology, Transcriptomics, Pseudogenes
 		</ResearchInterest>
 		<Biography>
-			Rhys is a senior clinical genetics registrar and an NIHR Academic Clinical Fellow (Clinical Genetics) at the Maurice Wohl Clinical Neuroscience Institute, King’s College London with the Ule lab (UK DRI). He completed his intercalated degree (major: neuroscience, 2015) and clinical training (2018) at the University of Oxford, and an MSc in Paediatrics and Child Health at UCL (2022). He undertook the Academic Foundation Programme in Brighton before completing junior paediatric training in London and an NIHR Academic Clinical Fellowship (Paediatrics) with the Ryten lab.
+		Rhys is a Wellcome Trust Clinical PhD Fellow at the University of Cambridge and an Honorary Clinical Genetics Registrar at Guy’s and St Thomas’ NHS Foundation Trust and Cambridge University Hospitals NHS Foundation Trust. 
 
+		During his PhD, he will use long-read sequencing and functional interrogation of iPSC-derived neurons to evaluate the brain-specific role of the PTEN/PTENP1/PTENP1-AS regulatory axis and other complex RNA regulatory mechanisms.
 
-			From October 2026, Rhys will re-join the Ryten lab as a Wellcome Clinical PhD Fellow. He will use long-read sequencing and functional interrogation of iPSC-derived neurons to evaluate the brain-specific role of the PTEN/PTENP1/PTENP1-AS regulatory axis.
+		He completed his intercalated degree (major: neuroscience, 2015) and clinical training (2018) at the University of Oxford, and an MSc in Paediatrics and Child Health at UCL (2022). He undertook the Academic Foundation Programme in Brighton before completing junior paediatric training in North Central and East London and an NIHR Academic Clinical Fellowship (Paediatrics) at UCL with the Ryten lab, after which he undertook senior clinical genetics training in South-East London and an NIHR Academic Clinical Fellowship (Clinical Genetics) at King’s College London with the Ule lab.
 		</Biography>
 		<ImagePath>rhys.png</ImagePath>
 		<GitHub>rhysdore</GitHub>
@@ -480,7 +481,7 @@
 		<GitHub>pilaralv</GitHub>
 		<GoogleScholar></GoogleScholar>
 		<ResearchGate></ResearchGate>
-		<CurrentMember>Y</CurrentMember>
+		<CurrentMember>N</CurrentMember>
 	</Person>
 	<Person>
 		<ID>29</ID>
@@ -516,7 +517,7 @@
 		<ID>31</ID>
 		<Name>Hannah Macpherson</Name>
 		<Title>MSc</Title>
-		<Job>Phd Student</Job>
+		<Job>PhD Student</Job>
 		<Email>hannah.macpherson.14@ucl.ac.uk</Email>
 		<ResearchInterest>
 		  Genomics, transcriptomics, gene expression, neurodegeneration, Parkinson’s Disease, developmental neurobiology
@@ -716,4 +717,138 @@
 		<ResearchGate>Jingtao-Wang-2191845705</ResearchGate>
 		<CurrentMember>Y</CurrentMember>
 	</Person>
+	<Person>
+		<ID>43</ID>
+		<Name>Seokjin (Sunny) Kim</Name>
+		<Title></Title>
+		<Job>PhD Student</Job>
+		<Email>sk2425@cam.ac.uk</Email>
+		<ResearchInterest>Genomic medicine, clinical neurosciences, rare diseases, therapeutic prioritisation, and translational therapeutics.</ResearchInterest>
+		<Biography>
+		Seokjin (Sunny) Kim completed his BSc in Sport and Exercise Medical Sciences at UCL, followed by an MPhil in Genomic Medicine at the University of Cambridge, where his research focused on developing a semi-automated workflow for rare disease therapeutic prioritisation.
+		
+		Currently, he is pursuing a PhD in Clinical Neurosciences at the Ryten Lab at the University of Cambridge, focusing on identifying therapeutic opportunities and understanding barriers to treatment development across rare diseases.
+		</Biography>
+		<ImagePath>sunny.png</ImagePath>
+		<GitHub></GitHub>
+		<GoogleScholar></GoogleScholar>
+		<ResearchGate></ResearchGate>
+		<CurrentMember>Y</CurrentMember>
+	</Person>
+	<Person>
+		<ID>44</ID>
+		<Name>Louise Huuki-Myers</Name>
+		<Title></Title>
+		<Job>PhD Student</Job>
+		<Email>Lah200@cam.ac.uk</Email>
+		<ResearchInterest>Spatial and single-cell transcriptomics, Cellular mechanisms of Alzheimer’s disease risk, Open-source bioinformatics tools and data visualization.</ResearchInterest>
+		<Biography>
+		Louise completed her BSc in Biology and Master’s in Bioinformatics at Temple University in Philadelphia, where she worked on computational approaches to studying evolution. 
+		
+		In 2020, she joined the Lieber Institute for Brain Development as a Research Associate, becoming a Staff Scientist in 2022. Working with Leonardo Collado-Torres, she uses single-nucleus RNA sequencing and spatial transcriptomics to map cell types in the human brain. She also develops R/Bioconductor tools to help researchers analyze and visualize their data.
+		
+		In 2024, she joined the Ryten lab as a part-time PhD student in Clinical Neuroscience at the University of Cambridge, where she is a member of Darwin College. Her PhD research combines single-cell and spatial transcriptomics to explore the cellular and molecular basis of Alzheimer’s disease risk.
+		</Biography>
+		<ImagePath>louise.png</ImagePath>
+		<GitHub>lahuuki</GitHub>
+		<GoogleScholar></GoogleScholar>
+		<ResearchGate>Louise-Huuki-Myers</ResearchGate>
+		<CurrentMember>Y</CurrentMember>
+	</Person>
+	<Pet>
+		<ID>45</ID>
+		<Name>Bruce and Jerry</Name>
+		<Nickname>The Baby Boy and Stripes</Nickname>
+		<HumanName>Louise</HumanName>
+		<ImagePath>louisecats.png</ImagePath>
+		<Bio>
+		When people meet Bruce (in the tux), the universal refrain is “Wow that’s a big cat!”, he has been large and in-charge in our lives since 2017. He is a sociable, cuddly guy, who loves chicken and family time on the couch. His partner-in-crime Jerry (in stripes) was rescued as a kitten by my husband Billy on the mean streets of Philadelphia. He is more of a fish guy, loves spending time on the patio, and takes his role monitoring the squirrels out of the window very seriously. Together they make sure there is never a dull moment in our house (or intact upholstery).
+		</Bio>
+	</Pet>
+	<Person>
+		<ID>46</ID>
+		<Name>Alissa Buhrmann</Name>
+		<Title></Title>
+		<Job>PhD Student</Job>
+		<Email>Ab3377@cam.ac.uk</Email>
+		<ResearchInterest>Parkinson’s, dementia, therapy development, neurodegenerative disease, neurogenetics.</ResearchInterest>
+		<Biography>
+		Alissa Buhrmann is a probationary PhD student in Clinical Neurosciences at the Ryten Lab, University of Cambridge. She holds a B.Sc. and an M.Sc. in Molecular Life Science from the University of Lübeck, with a focus on neurogenetics. Her bachelor's thesis investigated genetic causes of movement disorders. As an undergraduate assistant on the MDSGene project, she contributed to systematic reviews of genes linked to Parkinson's disease and dystonia-parkinsonism. Her master's project characterised brain endothelial cells in NEMO-deficient mice. She then interned at the University of Copenhagen, studying protein quality control of disease-linked missense variants. This work contributed to a published variant effect map of Parkin-mediated mitophagy in Parkinson's disease.
+		At the Ryten Lab, she is working on the development of antisense oligonucleotides in neurodegenerative disease. 
+		</Biography>
+		<ImagePath>alissa.png</ImagePath>
+		<GitHub></GitHub>
+		<GoogleScholar></GoogleScholar>
+		<ResearchGate></ResearchGate>
+		<CurrentMember>Y</CurrentMember>
+	</Person>
+	<Person>
+		<ID>47</ID>
+		<Name>Marjolein Burgers</Name>
+		<Title>Dr</Title>
+		<Job>Research Associate</Job>
+		<Email>mb2585@cam.ac.uk</Email>
+		<ResearchInterest>Transcriptomics, genetics, neurodegeneration, translational research.</ResearchInterest>
+		<Biography>
+		Marjolein is a Postdoctoral Research Associate in the Ryten Lab. She completed her PhD in genetics at the Biosciences Institute at Newcastle University, where her research focused on long-rang chromatin interactions in relation to gene expression regulation in osteoarthritis. After her PhD, she worked at a biotech startup where she performed genome-wide CRISPRi screening to identify targets for drug development for glioblastoma. In the Ryten lab, Marjolein is developing an ASO screening platform to regulate gene expression of neurodegenerative associated transcripts.
+		</Biography>
+		<ImagePath>marjolein.png</ImagePath>
+		<GitHub></GitHub>
+		<GoogleScholar></GoogleScholar>
+		<ResearchGate></ResearchGate>
+		<CurrentMember>Y</CurrentMember>
+	</Person>
+	<Person>
+		<ID>48</ID>
+		<Name>Spencer Grant</Name>
+		<Title></Title>
+		<Job>PhD Student</Job>
+		<Email>Spencermgrant3@gmail.com</Email>
+		<ResearchInterest>Neurodegenerative diseases; Long-read sequencing; Multi-omics; Open science and reproducible pipeline development</ResearchInterest>
+		<Biography>
+		Spencer is a PhD student co-affiliated with Prof. Ryten’s lab at the UK-DRI and Dr. Kimberley Billingsley’s group at the NIH Center for Alzheimer’s and Related Dementias. He completed his BSc in Computer Science at Macalester College in 2019 and his MSc in Data Science with a Bioinformatics concentration at University of Maryland – Baltimore County in 2024. Before his PhD, Spencer had worked on developing deep learning workflows to analyse high-dimensional fluorescence microscopy images before eventually transitioning to statistical genetics as a means of pursuing his interest in studying dementia. 
+		
+		The primary focus of Spencer’s PhD work is developing analytical workflows that leverage multimodal long-read sequencing datasets to better understand mechanisms underlying dementia. He has developed epigenetic clocks that benefit from the unique advantages of long-read sequencing, with a particular interest in applying these to better understand brain aging mechanisms and dementia-associated age acceleration. He is also working on exploring the impact of genetic variation on differential transcript usage in the human cortex, with hopes that this will help provide insights into the molecular underpinnings of neurodegeneration. 
+		</Biography>
+		<ImagePath>spencer.png</ImagePath>
+		<GitHub>spencermg</GitHub>
+		<GoogleScholar></GoogleScholar>
+		<ResearchGate>Spencer-Grant-3</ResearchGate>
+		<CurrentMember>Y</CurrentMember>
+	</Person>
+	<Pet>
+		<ID>49</ID>
+		<Name>Duke</Name>
+		<Nickname></Nickname>
+		<HumanName>Spencer Grant('s parents)</HumanName>
+		<ImagePath>spencerdog.png</ImagePath>
+		<Bio>
+		Duke is a seven year old golden retriever who was born in Ukraine. His interests include paw pets, belly rubs, eating, and sprinting back and forth nonstop for 30 minutes before immediately taking a 24-hour nap.		
+		</Bio>
+	</Pet>
+	<Person>
+		<ID>50</ID>
+		<Name>David Murphy</Name>
+		<Title></Title>
+		<Job>PhD Student and Bioinformatician</Job>
+		<Email>David.Murphy@ucl.ac.uk</Email>
+		<ResearchInterest>WES, Databases, Data curation, Variant Annotation, Long-read RNA.</ResearchInterest>
+		<Biography>
+		David studied CS at UCC in Ireland followed by an MSc in Bioinformatics. He then worked as a software programmer for a few years before moving to UCL IoN. There he worked as a bioinformatician for several years before beginning his PhD.
+		</Biography>
+		<ImagePath>davidmurphy.png</ImagePath>
+		<GitHub>MurphyDavid</GitHub>
+		<GoogleScholar></GoogleScholar>
+		<ResearchGate>David-Murphy-81</ResearchGate>
+		<CurrentMember>N</CurrentMember>
+	</Person>
+	<Pet>
+		<ID>51</ID>
+		<Name>Cookie Monster, Honey Monster and Betty Mew</Name>
+		<Nickname></Nickname>
+		<HumanName>David Murphy</HumanName>
+		<ImagePath>davidmurphypets.png</ImagePath>
+		<Bio>
+		</Bio>
+	</Pet>
 </TeamMembers>

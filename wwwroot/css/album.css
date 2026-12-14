@@ -17,8 +17,9 @@ html {
 }
 
 .cardColumn {
-    float: left;
-    width: 33%;
+    display: inline-block;
+    vertical-align: top;
+    width: 32.5%;
     margin-bottom: 16px;
     padding: 0 10px 25px;
 }
@@ -104,7 +105,6 @@ figure {
 .cardData figure:hover img {
     opacity: .6;
 }
-
 
 
 /* Non-IE styles here */

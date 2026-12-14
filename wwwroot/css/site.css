@@ -178,8 +178,9 @@ html {
 }
 
 .cardColumn {
-    float: left;
-    width: 33%;
+    display: inline-block;
+    vertical-align: top;
+    width: 32.5%;
     margin-bottom: 16px;
     padding: 0 10px 25px;
 }
@@ -274,8 +275,6 @@ figure {
     opacity: .6;
 }
 
-
-
 /* Non-IE styles here */
 /*@supports not (-ms-high-contrast: none) {
 
@@ -285,6 +284,4 @@ figure {
 
     }
 }*/
-
-
 
