@@ -12,8 +12,6 @@
 [![Visual Studio](https://img.shields.io/badge/Visual%20Studio-2026-5C2D91?logo=visualstudio&logoColor=white)](https://visualstudio.microsoft.com)
 [![Website](https://img.shields.io/badge/website-rytenlab.com-blue)](https://rytenlab.com/)
 
-[About the lab](#-about-the-lab) · [Features](#-features) · [Getting started](#-getting-started) · [Maintaining content](#-maintaining-content) · [API](#-coexp-api) · [Deployment](#-deployment)
-
 </div>
 
 ---
