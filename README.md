@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧬 RytenLab Website
+# RytenLab Website
 
 **The official website of the [Ryten Laboratory](https://rytenlab.com/)**
 <br>
@@ -18,7 +18,7 @@
 
 ---
 
-## 🔬 About the lab
+## About the lab
 
 The major focus of the Ryten Laboratory is the use of transcriptomic data as a functional read-out of the genome and how that read-out can inform our understanding of biological processes to improve human health. We work in neurogenetics, one of the most challenging disease areas and use transcriptomic data, primarily derived from human brain or brain relevant cell types, to build the resources required to improve the molecular understanding of complex and rare neurological diseases with a particular focus on neurodegenerative diseases.
 
@@ -26,11 +26,11 @@ We are highly collaborative and we are interested in making our work accessible 
 
 To find out more about our work and the people behind it just take a look at our [Team](https://rytenlab.com/RytenLab/Team) webpage.
 
-## 📖 About this project
+## About this project
 
 This repository contains the source code of the lab website, built as an **ASP.NET Core MVC** application (Model–View–Controller) on **.NET 10**.
 
-## ✨ Features
+## Features
 
 | Area | What it provides |
 |---|---|
@@ -42,7 +42,7 @@ This repository contains the source code of the lab website, built as an **ASP.N
 | **Cookie consent** | Google Analytics only loads after a visitor accepts cookies |
 | **Privacy** | A privacy policy page at `/RytenLab/Privacy` |
 
-## 🧰 Tech stack
+## Tech stack
 
 | Layer | Technology |
 |---|---|
@@ -52,7 +52,7 @@ This repository contains the source code of the lab website, built as an **ASP.N
 | Data | XML files (team and publications), no database |
 | API | ASP.NET Core Web API controllers with input validation and rate limiting |
 
-## 📁 Project structure
+## Project structure
 
 ```
 RytenLab_Web
@@ -74,7 +74,7 @@ RytenLab_Web
 └── Startup.cs
 ```
 
-## 🚀 Getting started
+## Getting started
 
 ### Prerequisites
 
@@ -94,7 +94,7 @@ The console shows the address the site is listening on. Or open `RytenLab_Web.sl
 
 > **Note:** the CoExp API pages call the live CoExp R service. Its base URL is set in `Repositories/API/coexpRepository.cs`.
 
-## 📝 Maintaining content
+## Maintaining content
 
 ### Team members and pets: `App_Data/team.xml`
 
@@ -125,7 +125,7 @@ Each person is a `<Person>` element, and each pet is a `<Pet>` element. Every fi
 
 Each `<Publication>` has `Title`, `Authors`, `Abstract`, `JournalInfo`, `Year` and `DOI`. The `DOI` field holds the full link (starting with `https://`). Entries without a valid web link show no *Read* button.
 
-## 🔌 CoExp API
+## CoExp API
 
 Base path: `/rytenlab_api/Coexp/`
 
@@ -152,14 +152,14 @@ curl -X POST https://localhost:<port>/rytenlab_api/Coexp/GetAvailableNetworks \
 
 Request bodies use the keys `Category`, `Network`, `Module`, `Categories`, `Networks`, `Genes` and `TopGenes`. All values are validated for length and allowed characters, and the API is rate limited per client IP address (30 requests per minute).
 
-## 🔒 Security notes
+## Security notes
 
 - Team data lives in `App_Data`, which is not served as a static file.
 - Member and pet pages are looked up on the server by ID, and nothing submitted by the visitor is shown back on the page.
 - Error pages show only a request ID, and details go to the application log.
 - Google Analytics is loaded only after cookie consent.
 
-## 🌐 Deployment
+## Deployment
 
 The site runs on Kestrel behind the Apache HTTP Server. The app reads the `X-Forwarded-For` and `X-Forwarded-Proto` headers from the proxy.
 
@@ -169,18 +169,18 @@ dotnet publish -c Release -o publish
 
 Before deploying, check that `App_Data/team.xml` is in the publish output, or the Team pages will fail. Old files are not removed from the server by a new publish, so delete anything you have removed from the project (for example, a previous `wwwroot/xml/team.xml`).
 
-## 👩‍💻 Author
+## Author
 
 **Sonia García-Ruiz** - Website UI developer.
 
 Get in touch with Sonia at [s.ruiz@ucl.ac.uk](mailto:s.ruiz@ucl.ac.uk).
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - All [RytenLab](https://rytenlab.com/RytenLab/Team) members.
 - [University of Murcia](https://www.um.es/).
 - [University College of London](https://www.ucl.ac.uk/).
 
-## 📄 License
+## License
 
 See the [LICENSE](LICENSE) file.
